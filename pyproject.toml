@@ -1,7 +1,15 @@
 [project]
 name = "check-arxiv"
-version = "0.1.0"
-description = "Add your description here"
+version = "0.2.0"
+description = "Check arxiv links in edge bookmarks on windows"
 readme = "README.md"
 requires-python = ">=3.8"
-dependencies = []
+dependencies = [
+    "bs4>=0.0.2",
+    "requests>=2.32.4",
+]
+
+[dependency-groups]
+dev = [
+    "ruff>=0.15.4",
+]
