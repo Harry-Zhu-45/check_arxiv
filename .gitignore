@@ -1,0 +1,16 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# 中间文件
+bookmarks.json
+arxiv_links.txt
+arxiv_published.txt
+arxiv_failed.txt
